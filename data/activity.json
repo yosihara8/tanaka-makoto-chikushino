@@ -227,6 +227,11 @@
    "page": "https://www.city.chikushino.fukuoka.jp/soshiki/1/23086.html",
    "records": [
     {
+     "label": "建設環境委員会（令和8年9月4日）",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35473.pdf",
+     "spoke": true
+    },
+    {
      "label": "建設環境委員会（令和8年6月16日）",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34398.pdf",
      "spoke": true
@@ -260,11 +265,6 @@
      "label": "建設環境委員会（令和6年12月13日）",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/26608.pdf",
      "spoke": true
-    },
-    {
-     "label": "建設環境委員会（令和6年12月16日）",
-     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/26610.pdf",
-     "spoke": true
     }
    ]
   },
@@ -273,6 +273,11 @@
    "icon": "▤",
    "page": "https://www.city.chikushino.fukuoka.jp/soshiki/1/30311.html",
    "records": [
+    {
+     "label": "予算審査委員会（令和8年8月31日）",
+     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35464.pdf",
+     "spoke": true
+    },
     {
      "label": "予算審査委員会（令和8年6月11日）",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34392.pdf",
@@ -307,11 +312,6 @@
      "label": "予算審査委員会（令和8年3月16日）",
      "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33492.pdf",
      "spoke": true
-    },
-    {
-     "label": "予算審査委員会（令和8年3月18日）",
-     "url": "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33493.pdf",
-     "spoke": true
     }
    ]
   }
@@ -334,8 +334,10 @@
   "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33489.pdf": "spoke",
   "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33491.pdf": "spoke",
   "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33492.pdf": "spoke",
-  "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33493.pdf": "spoke"
+  "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/33493.pdf": "spoke",
+  "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35473.pdf": "spoke",
+  "https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35464.pdf": "spoke"
  },
  "checked_month": "2026-11",
- "updated": "2026-10-10"
+ "updated": "2026-11-30"
 }
